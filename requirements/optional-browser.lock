@@ -10,9 +10,9 @@ anyio==4.15.1 \
     # via
     #   browserbase
     #   httpx
-browserbase==1.24.0 \
-    --hash=sha256:8693bd00f10ce60186c3071a069b76ace16e3ced8265c6cecd6c0a2c95c2dbfd \
-    --hash=sha256:c16359ce017c68799eea83db3d712be5d629021bf78fe51e50025054f32d3ac6
+browserbase==1.29.0 \
+    --hash=sha256:01a2446e140a83cd69466d073adb1e65564364227e0fd130b145f57891b0c5d7 \
+    --hash=sha256:17cab5639ecfcaacb8f30c74117b5337cdeed35a582244f3900e078a6aa336a0
     # via -r requirements/optional-browser.in
 certifi==2026.7.22 \
     --hash=sha256:62f22742b58a1a33014a2b6b706588a8d7e2a88ae7bd1a6ebe8c992928483775 \
