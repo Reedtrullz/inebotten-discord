@@ -248,9 +248,9 @@ beautifulsoup4==4.15.0 \
     --hash=sha256:288e3ca7d54b06f2ac191970bc275c1939cb46d450b255bf6718b04aa37ab4f7 \
     --hash=sha256:d6f88de62e1d4e38ecb1077eb9724cd0eff29d2a08ca16a401e9b9e93f117cf9
     # via googlesearch-python
-browserbase==1.28.0 \
-    --hash=sha256:ac71db53dbf1475ce022ac5ebfdb65b7f32fc44f89d8e0494466b21cc3241aab \
-    --hash=sha256:fdd2bca0d7b36d7c01235e29c974bd568a3b8e634d7dea3d2b97bcdf8375b0d3
+browserbase==1.29.0 \
+    --hash=sha256:01a2446e140a83cd69466d073adb1e65564364227e0fd130b145f57891b0c5d7 \
+    --hash=sha256:17cab5639ecfcaacb8f30c74117b5337cdeed35a582244f3900e078a6aa336a0
     # via -r requirements/optional-browser.in
 certifi==2026.7.22 \
     --hash=sha256:62f22742b58a1a33014a2b6b706588a8d7e2a88ae7bd1a6ebe8c992928483775 \
